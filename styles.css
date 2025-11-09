@@ -1,0 +1,373 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  background-color: #fdf6ef;
+  padding-top: 100px;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fdf6ef; 
+  z-index: 1000; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+}
+
+
+nav .image {
+  display: flex;
+  align-items: center;
+}
+
+nav .image img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+nav .links {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+  padding-right: 10px;
+}
+
+nav .links a {
+  margin: 10px;
+  text-decoration: none;
+  color: #413730;
+  font-size: large;
+}
+
+.header-main {
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.header-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-right: 50px;
+}
+
+.header-item button {
+  background-color: #86593d;
+  width: 200px;
+  height: 50px;
+  border-radius: 20px;
+  color: white;
+  border: none;
+}
+
+.title {
+  font-size: 80px;
+}
+
+.coffee-cup {
+  height: 500px;
+}
+
+.coffee-cup img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* ABOUT */
+.about {
+  background-color: #fefefa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 10%;
+  gap: 40px;
+}
+
+.about-items {
+  font-size: xx-large;
+}
+
+.restaurant img {
+  height: 300px;
+  width: auto;
+}
+
+/* MENU */
+.menu-section {
+  background-color: #fdf6ef;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.menu-item {
+  height: 300px;
+  width: 300px;
+  background-color: #fefffb;
+  border-radius: 20px;
+  padding: 10px;
+  margin: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-item img {
+  height: 150px;
+}
+
+/* SPECIALS */
+.specials {
+  background-color: #845938;
+  color: white;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.specials-sect {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.special-item {
+  background-color: #966f50;
+  width: 280px;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+  background-color: #fffffa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 10px;
+}
+
+.gallery h1 {
+  color: #413730;
+}
+
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.gallery-item {
+  height: 250px;
+  width: 250px;
+  border-radius: 20px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* CONTACT */
+.contact {
+  background-color: #faf6f3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.contact form {
+  width: 100%;
+  max-width: 400px;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+input {
+  width: 90%;
+  height: 50px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+form button {
+  background-color: #86593d;
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #966f50;
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.footer-socials img {
+  height: 60px;
+  width: 60px;
+  margin-right: 10px;
+}
+
+/* ---------------- MOBILE RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+  }
+
+  nav .links {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  nav .links a {
+    font-size: medium;
+    margin: 5px;
+  }
+
+  .header-main {
+    flex-direction: column-reverse;
+    text-align: center;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .header-item {
+    margin: 0;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .coffee-cup {
+    height: 300px;
+    width: 100%;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .about-items {
+    font-size: large;
+  }
+
+  .restaurant img {
+    width: 100%;
+    height: auto;
+  }
+
+  .menu-item {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .specials-sect {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .special-item {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .gallery-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery-item {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .contact form {
+    width: 90%;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-socials,
+  .footer-network {
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 32px;
+  }
+
+  nav .links a {
+    font-size: small;
+  }
+
+  .menu-item img {
+    height: 100px;
+  }
+
+  .special-item h1 {
+    font-size: 20px;
+  }
+}
